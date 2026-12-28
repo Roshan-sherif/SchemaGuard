@@ -1,0 +1,49 @@
+
+# Dependencies
+node_modules/
+
+Documentation/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+coverage/
+
+# Temporary files
+tmp/
+temp/
+uploads/
+extracted/
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.nyc_output/
+
+# Prisma generated client (if customized locally)
